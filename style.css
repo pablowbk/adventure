@@ -1,0 +1,60 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+:root {
+  /* Fondos y Sombras (Profundidad) */
+  --color-bg-dark: #0a0a0c; /* Negro casi puro para bordes y vacíos */
+  --color-surface: #1e1e26; /* Azul grisáceo oscuro (sombras de cuevas) */
+
+  /* Tonos Tierra (Escenarios y Piedra) */
+  --color-primary: #8b6d43; /* Marrón cuero / Arena húmeda */
+  --color-primary-light: #c29d62; /* Arena del desierto / Piedra caliza */
+
+  /* Interfaz y Verbos (El clásico sistema SCUMM) */
+  --color-accent: #ffcc00; /* Amarillo "Indiana": El color de los verbos activos */
+  --color-text-ui: #55ff55; /* Verde fósforo (opcional para diálogos o inventario) */
+
+  /* Detalles de Aventura */
+  --color-danger: #ae2d2d; /* Rojo terracota para trampas o peligro */
+  --color-sky-night: #2c3e50; /* Azul medianoche para exteriores nocturnos */
+
+  /* --- CONFIGURACIÓN RENDERIZADO PIXEL-ART --- */
+  --pixel-border: 4px solid var(--color-bg-dark);
+}
+
+body {
+  font-family: 'Press Start 2P', system-ui;
+  color: #333;
+  height: 100dvh;
+  color-scheme: light dark;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  cursor: crosshair;
+}
+
+.actions {
+  display: grid;
+  grid-template-columns: repeat(3, 150px);
+}
+
+.actions ul {
+  list-style-type: none;
+}
+
+.actions li {
+  background: #eee;
+  border: 2px solid #333;
+  padding: 0.5rem;
+  text-align: center;
+  cursor: pointer;
+  font-size: 0.75rem;
+
+  &:hover {
+    background: #ddd;
+  }
+}
